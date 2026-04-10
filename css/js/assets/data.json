@@ -1,0 +1,10 @@
+{
+  "organization": "WildGuard",
+  "mission": "To protect endangered wildlife and restore natural habitats.",
+  "impactStats": {
+    "acresProtected": 1200000,
+    "speciesSaved": 340,
+    "countriesActive": 45,
+    "volunteers": 12000
+  }
+}
